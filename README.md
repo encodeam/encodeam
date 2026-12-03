@@ -1,43 +1,65 @@
 <div align="center">
-  <img src="header.svg" width="100%" alt="Aniket Mishra — Full Stack Developer · Web3 & AI Explorer" />
+  <img src="./header.svg" alt="EARTH-2099 // REPLACING 0s WITH 1s" width="100%" />
 </div>
 
-<br>
+<br />
 
-I'm a **developer and data engineer** who builds full-stack products, GPU tooling and AI systems, with a soft spot for **Web3**.
+```text
+> ORIGIN:        SRM IST // B.TECH CS
+> DIRECTIVE:     REPLACING 0s WITH 1s :)
+> CURRENT STATE: SHIPPING FULL-STACK · BREAKING SMART CONTRACTS · TRAINING MODELS
+```
 
-`$ ls ~/now`
+<br />
 
-- **Nomad**, a platform for real-world connections and elderly companionship
-- SAR image colorization and air-quality mapping
-- Smart contracts in Solidity on Ethereum
+### `█ ACTIVE DISPATCHES`
 
-`$ cat ~/featured/blink.md`
+| `ID` | `PROJECT / DOMAIN` | `BRIEF` |
+| :--- | :--- | :--- |
+| **`01`** | **NOMAD** | Building a platform for real-world connections & elderly companionship. Less doomscrolling, more actual humans. |
+| **`02`** | **VISION & CLIMATE AI** | Teaching machines to see—SAR image colorization and air-quality mapping. |
+| **`03`** | **WEB3 // SOLIDITY** | Writing Ethereum smart contracts and decentralized auth flows. |
+| **`04`** | **OFF THE CLOCK** | Open-source commits, chess endgames, and sci-fi rabbit holes. |
 
-<img src="blink.svg" width="100%" alt="Blink: GPU performance prediction" />
+<br />
 
-`$ cat stack.txt`
+### `█ RUNTIME SPEC`
 
-JavaScript · TypeScript · Python · Solidity · React · Next.js · Tailwind · Node.js · Express · Firebase · AWS · Docker · MongoDB · PostgreSQL · MySQL · Git
+```yaml
+languages:    [ TypeScript, JavaScript, Python, Solidity ]
+frontend:     [ React, Next.js, Tailwind CSS ]
+backend:      [ Node.js, Express, WebRTC, Firebase ]
+databases:    [ PostgreSQL, MongoDB, MySQL ]
+infra:        [ AWS, Docker, Git ]
+```
 
-`$ git log --oneline experience`
+<br />
 
-- **Data Engineer**, Infosys
-- **AI Evaluation**, Deccan AI: freelance RLHF and LLM output review
-- **App Development Intern**, LGQ Solutions: C#/.NET, MySQL, pytest, GitHub Actions
-- Built full-stack apps with React, Node.js and MongoDB, plus real-time video with WebRTC and Firebase, and Web3 wallet login
+<details>
+<summary><code>[+] EXPAND // FIELD EXPERIENCE & TELEMETRY</code></summary>
+<br />
 
-`$ gh stats --user Aniketxmishra`
+**`// EXPERIENCE LOG`**
+- Shipped full-stack web apps (**React, Node.js, MongoDB**) and real-time video pipelines (**WebRTC + Firebase**).
+- Architected third-party API integrations and authentication systems, including **Web3 wallet login**.
+- Built and shipped in agile, cross-functional engineering teams.
+
+<br />
+
+**`// GITHUB TELEMETRY`**
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Aniketxmishra&show_icons=true&count_private=true&bg_color=0D1117&border_color=FF003C&title_color=FFFFFF&icon_color=FF003C&text_color=8B949E" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aniketxmishra&layout=compact&bg_color=0D1117&border_color=1A3BFF&title_color=FFFFFF&text_color=8B949E" height="160" alt="Top Languages" />
+</div>
+
+</details>
+
+<br />
+
+---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aniketxmishra&show_icons=true&theme=dark&bg_color=0b0b0c&title_color=f4f4f5&text_color=a1a1aa&icon_color=F75C7E&hide_border=true&count_private=true" height="150" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aniketxmishra&layout=compact&theme=dark&bg_color=0b0b0c&title_color=f4f4f5&text_color=a1a1aa&hide_border=true" height="150" alt="Top languages" />
+  <a href="mailto:anik8mishra@gmail.com"><code>[ EMAIL ]</code></a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/anik8mishra"><code>[ LINKEDIN ]</code></a> &nbsp;·&nbsp;
+  <a href="https://aniketmishra.vercel.app"><code>[ PORTFOLIO ]</code></a>
 </div>
-
-`$ ./connect.sh`
-
-[Email](mailto:anik8mishra@gmail.com) · [LinkedIn](https://linkedin.com/in/anik8mishra)
-
-<br>
-
-<p align="center"><code>$ exit</code></p>
