@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 270" width="100%">
+  <defs>
+    <pattern id="halftone" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#FF003C" opacity="0.18" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="840" height="270" rx="10" fill="#0D1117" stroke="#FF003C" stroke-width="1.5" />
+  <rect width="840" height="270" rx="10" fill="url(#halftone)" />
+
+  <style>
+    .mono {
+      font-family: 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13.5px;
+    }
+    .mask  { fill: #FF003C; }
+    .eye   { fill: #FFFFFF; }
+    .blue  { fill: #1A3BFF; }
+    .muted { fill: #484F58; }
+    .light { fill: #8B949E; }
+
+    /* Spider-Verse Chromatic Glitch */
+    .glitch-blue { animation: glitchBlue 3.2s infinite steps(1); opacity: 0; }
+    @keyframes glitchBlue {
+      0%, 86%, 100% { transform: translate(0, 0); opacity: 0; }
+      87% { transform: translate(5px, -1px); opacity: 0.8; }
+      89% { transform: translate(-4px, 1px); opacity: 0.8; }
+      91% { transform: translate(2px, 0); opacity: 0.45; }
+      93% { transform: translate(0, 0); opacity: 0; }
+    }
+
+    /* Spider-Sense Tingle */
+    .sense       { animation: tingle 2s infinite ease-in-out; }
+    .sense-delay { animation: tingle 2s infinite ease-in-out 0.35s; }
+    @keyframes tingle {
+      0%, 100% { opacity: 0.1; }
+      50%      { opacity: 1; }
+    }
+
+    /* Terminal Cursor */
+    .cursor { animation: blink 1s infinite steps(1); }
+    @keyframes blink {
+      0%, 49%   { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+  </style>
+
+  
+  <g stroke="#21262D" stroke-width="1" fill="none">
+    <line x1="0" y1="0" x2="180" y2="120" />
+    <line x1="0" y1="0" x2="110" y2="180" />
+    <line x1="0" y1="0" x2="230" y2="55" />
+    <path d="M 45 10 Q 35 35 15 45" />
+    <path d="M 95 22 Q 72 68 35 88" />
+    <path d="M 150 35 Q 112 100 58 130" />
+
+    <line x1="840" y1="0" x2="660" y2="120" />
+    <line x1="840" y1="0" x2="730" y2="180" />
+    <line x1="840" y1="0" x2="610" y2="55" />
+    <path d="M 795 10 Q 805 35 825 45" />
+    <path d="M 745 22 Q 768 68 805 88" />
+    <path d="M 690 35 Q 728 100 782 130" />
+  </g>
+
+  
+  <g class="sense" stroke="#FF003C" stroke-width="2" fill="none" stroke-linecap="round">
+    <polyline points="235,80 250,70 245,88 262,78" />
+    <polyline points="222,118 238,110 234,126 250,118" />
+    <polyline points="605,80 590,70 595,88 578,78" />
+    <polyline points="618,118 602,110 606,126 590,118" />
+  </g>
+  <g class="sense-delay" stroke="#1A3BFF" stroke-width="1.5" fill="none" stroke-linecap="round">
+    <polyline points="258,48 271,42 268,56 281,50" />
+    <polyline points="582,48 569,42 572,56 559,50" />
+  </g>
+
+  
+  <g class="mono blue glitch-blue">
+    <text x="310" y="42">       ▄▄█████████▄▄       </text>
+    <text x="310" y="58">     ▄███████████████▄     </text>
+    <text x="310" y="74">    ███████████████████    </text>
+    <text x="310" y="90">   ██      █████      ██   </text>
+    <text x="310" y="106">   ██ ██▄   ███   ▄██ ██   </text>
+    <text x="310" y="122">   ██ ▀███▄  █  ▄███▀ ██   </text>
+    <text x="310" y="138">   ██  ▀███  █  ███▀  ██   </text>
+    <text x="310" y="154">    ██  ▀▀▀ ███ ▀▀▀  ██    </text>
+    <text x="310" y="170">     ████▄▄▄███▄▄▄████     </text>
+    <text x="310" y="186">      ▀█████████████▀      </text>
+    <text x="310" y="202">        ▀▀███████▀▀        </text>
+  </g>
+
+  
+  <g class="mono mask">
+    <text x="310" y="42">       ▄▄█████████▄▄       </text>
+    <text x="310" y="58">     ▄███████████████▄     </text>
+    <text x="310" y="74">    ███████████████████    </text>
+    <text x="310" y="90">   ██      █████      ██   </text>
+    <text x="310" y="106">   ██ <tspan class="eye">██▄</tspan>   ███   <tspan class="eye">▄██</tspan> ██   </text>
+    <text x="310" y="122">   ██ <tspan class="eye">▀███▄</tspan>  █  <tspan class="eye">▄███▀</tspan> ██   </text>
+    <text x="310" y="138">   ██  <tspan class="eye">▀███</tspan>  █  <tspan class="eye">███▀</tspan>  ██   </text>
+    <text x="310" y="154">    ██  <tspan class="eye">▀▀▀</tspan> ███ <tspan class="eye">▀▀▀</tspan>  ██    </text>
+    <text x="310" y="170">     ████▄▄▄███▄▄▄████     </text>
+    <text x="310" y="186">      ▀█████████████▀      </text>
+    <text x="310" y="202">        ▀▀███████▀▀        </text>
+  </g>
+
+  
+  <text x="34" y="196" class="mono muted">01001010 11010001</text>
+  <text x="668" y="196" class="mono muted">EARTH-2099 // DEV</text>
+
+  
+  <line x1="34" y1="218" x2="806" y2="218" stroke="#30363D" stroke-width="1" />
+  <text x="34" y="244" class="mono light">
+    <tspan class="mask">&gt;</tspan> FULL-STACK <tspan class="mask">·</tspan> WEB3 <tspan class="mask">·</tspan> AI <tspan class="eye cursor">_</tspan>
+  </text>
+  <text x="582" y="244" class="mono mask">[ REPLACING 0s WITH 1s ]</text>
+</svg>
